@@ -1,4 +1,4 @@
-# Les maths de M. Karmati
+# Les cours de M. Karmati · Collège Marie-Laurencin
 
 Site des élèves : **https://jkarmati.github.io/**
 
