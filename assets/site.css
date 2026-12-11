@@ -30,7 +30,7 @@ a:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
 /* home: dividers */
 .home{background-color:var(--bg);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:26px 26px}
 .hello{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:clamp(36px,5vw,56px)}
-.hello h1{font-size:clamp(34px,5vw,52px);max-width:17ch;background:var(--bg);padding:4px 10px 4px 0}
+.hello h1{font-size:clamp(28px,3.6vw,42px);max-width:28ch;background:var(--bg);padding:4px 10px 4px 0}
 .hello p{margin:0;max-width:36ch;font-size:18px;color:var(--soft);background:var(--bg);padding:4px 0}
 .divs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,2vw,26px);padding-top:30px}
 .div{position:relative;display:flex;flex-direction:column;text-decoration:none;background:var(--c);color:var(--t);border-radius:6px 18px 18px 18px;padding:24px 24px 22px;min-height:360px;box-shadow:0 2px 0 rgba(0,0,0,.12),0 14px 28px -18px rgba(0,0,0,.45);transition:transform .2s}
