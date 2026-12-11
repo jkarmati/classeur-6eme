@@ -4,7 +4,7 @@
 
 L'espace enseignant est accessible ici :
 
-**https://jkarmati.github.io/classeur-6eme/gestion.html**
+**https://jkarmati.github.io/6e/classeur/gestion.html**
 
 Il permet de :
 - Choisir « Fiches » ou l'un des six intercalaires.
@@ -16,7 +16,7 @@ Il permet de :
 **Configuration nécessaire une seule fois (puis à renouveler à l'expiration de l'autorisation) :**
 1. Sur ton compte GitHub, ouvre https://github.com/settings/personal-access-tokens/new .
 2. Crée un **Fine-grained personal access token** avec un nom reconnaissable, par exemple `Classeur virtuel 6e`, et une date d'expiration.
-3. Dans **Resource owner**, sélectionne **jkarmati** ; dans **Repository access**, sélectionne **Only select repositories**, puis **classeur-6eme** uniquement.
+3. Dans **Resource owner**, sélectionne **jkarmati** ; dans **Repository access**, sélectionne **Only select repositories**, puis **jkarmati.github.io** uniquement.
 4. Dans **Repository permissions**, règle **Contents → Read and write**. Tu n'as pas besoin de donner d'autres droits.
 5. Termine la création et copie le jeton. **Ne le partage pas et ne le dépose pas dans le dépôt ou sur Pronote.**
 6. Ouvre l'espace enseignant, colle le jeton dans la zone réservée et clique sur **Accéder au classeur**.

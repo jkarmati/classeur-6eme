@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex,nofollow">
 <meta name="referrer" content="no-referrer">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src https://api.github.com; base-uri 'self'; form-action 'none'">
-<title>Gérer le classeur de 3e — Espace enseignant</title>
+<title>Gérer le classeur de 6e — Espace enseignant</title>
 <style>
 :root{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;color:#263b48;background:#edf2ee}
 *{box-sizing:border-box}
@@ -70,12 +70,12 @@ footer{color:#66817b;font-size:12px;text-align:center;line-height:1.7;margin-top
 <body>
 <main>
 <header>
-<div><small>Enseignant · Classeur de troisième</small><h1>Gérer mon classeur</h1><p class="subtitle">Déposer les documents et choisir leur ordre sans renommer les fichiers.</p></div>
+<div><small>Enseignant · Classeur de sixième</small><h1>Gérer mon classeur</h1><p class="subtitle">Déposer les documents et choisir leur ordre sans renommer les fichiers.</p></div>
 <a class="back" href="./">← Voir le classeur des élèves</a>
 </header>
 <section class="panel" id="loginPanel">
 <h2>1. Ouvrir mon espace de gestion</h2>
-<p class="note">Le classeur est public en lecture, mais seul le titulaire d'une autorisation GitHub peut le modifier. Les classeurs 6e, 5e et 3e sont hébergés dans le même dépôt ; ton jeton GitHub actuel fonctionne donc pour les trois, ainsi que ta phrase de passe si tu l'as enregistrée sur cet appareil. Pour la première utilisation, crée un <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener noreferrer">jeton d'accès GitHub à permissions limitées</a> : propriétaire <strong>jkarmati</strong>, dépôt <strong>classeur-6eme</strong> uniquement, autorisation <strong>Contents : Read and write</strong>. Fixe-lui une durée d'expiration. Il faudra en créer un nouveau à son expiration.</p>
+<p class="note">Le classeur est public en lecture, mais seul le titulaire d'une autorisation GitHub peut le modifier. Pour la première utilisation, crée un <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener noreferrer">jeton d'accès GitHub à permissions limitées</a> : propriétaire <strong>jkarmati</strong>, dépôt <strong>jkarmati.github.io</strong> uniquement, autorisation <strong>Contents : Read and write</strong>. Fixe-lui une durée d'expiration. Il faudra en créer un nouveau à son expiration.</p>
 <div class="info"><strong>Sécurité :</strong> le jeton donne le droit de modifier ton dépôt GitHub. Pour éviter de le retaper, tu peux l'enregistrer <strong>chiffré uniquement dans ce navigateur</strong>, protégé par une longue phrase de passe. N'utilise cette option que sur ton appareil personnel. Rien n'est enregistré en clair ni publié sur GitHub.</div>
 <div id="savedLogin" class="vault-box hidden">
 <h3>🔒 Déverrouiller mon classeur</h3>
@@ -109,7 +109,7 @@ footer{color:#66817b;font-size:12px;text-align:center;line-height:1.7;margin-top
 </main>
 <script>
 'use strict';
-const OWNER='jkarmati', REPO='classeur-6eme', BRANCH='main', ROOT='3eme';
+const OWNER='jkarmati', REPO='jkarmati.github.io', BRANCH='main', ROOT='6e/classeur';
 const SECTIONS=[
  {key:'00-fiches',label:'Fiches (avant les intercalaires)'},
  {key:'01-activites',label:'1 – Activités'},

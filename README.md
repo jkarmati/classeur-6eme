@@ -1,17 +1,19 @@
-# Classeur virtuel de 6e
+# Les maths de M. Karmati
 
-Site public pour les élèves : https://jkarmati.github.io/classeur-6eme/
+Site des élèves : **https://jkarmati.github.io/**
 
-**Espace enseignant (dépôt des documents et ordre personnalisé) :** https://jkarmati.github.io/classeur-6eme/gestion.html
+| Adresse | Contenu |
+|---|---|
+| `/` | Accueil : choix du niveau |
+| `/6e/` `/5e/` `/3e/` | Page du niveau : classeur, classe WIMS, parcours libre |
+| `/<niveau>/classeur/` | Classeur virtuel (fiches + six intercalaires) |
+| `/<niveau>/classeur/gestion.html` | Espace enseignant du classeur (dépôt et ordre des documents) |
+| `/<niveau>/parcours/` | Parcours WIMS libre, sans compte (modules publics AMU dans `modules/`) |
+| `/6e/revisions/` | Révisions du DS de 6e |
+| `/classeur-6eme/…` | Redirections des anciennes adresses |
 
-Le classeur reproduit le rangement papier (fiches avant six intercalaires, rectos et versos extérieurs des livrets). Chaque document est accessible en PDF entier pour impression.
+- Les documents de chaque classeur sont dans `<niveau>/classeur/documents/`, l'ordre dans `<niveau>/classeur/ordre.json`.
+- Les liens de connexion aux classes WIMS AMU (6e4, 5e, 3e3) et les textes des pages de niveau sont générés dans `index.html`, `6e/index.html`, `5e/index.html`, `3e/index.html` ; le style commun est `assets/site.css`.
+- Le jeton GitHub de l'espace enseignant doit avoir « Contents : Read and write » sur le dépôt **jkarmati.github.io**.
 
-## Mise à jour facile
-
-L'espace enseignant permet de déposer des PDF ou images dans l'intercalaire choisi et de choisir leur ordre par glisser-déposer (ou ↑ / ↓ sur téléphone). **Il n'est plus nécessaire de renommer les fichiers ni d'utiliser GitHub Desktop pour les nouveaux documents.**
-
-Une autorisation GitHub personnelle limitée à ce dépôt, avec permission « Contents : Read and write », est nécessaire pour enregistrer les changements. Après la première connexion, l'enseignant peut choisir une phrase de passe longue pour conserver **une version chiffrée du jeton uniquement dans son navigateur personnel** (AES-GCM, dérivation PBKDF2). Ni le jeton en clair ni la phrase de passe ne sont publiés dans les fichiers du site.
-
-Les modifications sont visibles après le déploiement GitHub Pages (généralement quelques minutes).
-
-Voir **GUIDE_INSTALLATION.md** pour les détails.
+Voir **GUIDE_INSTALLATION.md** pour l'espace enseignant.
