@@ -9,6 +9,7 @@ Site des élèves : **https://jkarmati.github.io/**
 | `/<niveau>/classeur/` | Classeur virtuel (fiches + six intercalaires) |
 | `/<niveau>/classeur/gestion.html` | Espace enseignant du classeur (dépôt et ordre des documents) |
 | `/<niveau>/parcours/` | Parcours WIMS libre, sans compte (modules publics AMU dans `modules/`) |
+| `/<niveau>/capsules/` | Capsules vidéo (méthode + exercice corrigé) ; vidéos dans `capsules/videos/<code>.mp4`, liste dans `capsules.json` |
 | `/6e/revisions/` | Révisions du DS de 6e |
 | `/classeur-6eme/…` | Redirections des anciennes adresses |
 

@@ -1,0 +1,92 @@
+[
+ {
+  "code": "D1",
+  "titre": "Calculer une probabilité",
+  "sous_titre": "",
+  "duree": 103
+ },
+ {
+  "code": "D4",
+  "titre": "Calculer une moyenne",
+  "sous_titre": "",
+  "duree": 86
+ },
+ {
+  "code": "D5",
+  "titre": "Étendue et médiane",
+  "sous_titre": "",
+  "duree": 85
+ },
+ {
+  "code": "D8",
+  "titre": "Image et antécédent",
+  "sous_titre": "",
+  "duree": 103
+ },
+ {
+  "code": "D9",
+  "titre": "Calculer une image",
+  "sous_titre": "",
+  "duree": 107
+ },
+ {
+  "code": "D10",
+  "titre": "Lire sur une courbe",
+  "sous_titre": "",
+  "duree": 104
+ },
+ {
+  "code": "G1",
+  "titre": "Théorème de Pythagore",
+  "sous_titre": "",
+  "duree": 181
+ },
+ {
+  "code": "G3",
+  "titre": "Théorème de Thalès",
+  "sous_titre": "",
+  "duree": 118
+ },
+ {
+  "code": "G4",
+  "titre": "Parallèles ou non",
+  "sous_titre": "",
+  "duree": 116
+ },
+ {
+  "code": "CM2",
+  "titre": "Additionner deux fractions",
+  "sous_titre": "",
+  "duree": 126
+ },
+ {
+  "code": "N1",
+  "titre": "Multiples et diviseurs",
+  "sous_titre": "",
+  "duree": 105
+ },
+ {
+  "code": "N2",
+  "titre": "Décomposer en facteurs premiers",
+  "sous_titre": "",
+  "duree": 110
+ },
+ {
+  "code": "N3",
+  "titre": "Rendre une fraction irréductible",
+  "sous_titre": "",
+  "duree": 111
+ },
+ {
+  "code": "N4",
+  "titre": "Développer et réduire",
+  "sous_titre": "",
+  "duree": 135
+ },
+ {
+  "code": "N5",
+  "titre": "Programme de calcul",
+  "sous_titre": "",
+  "duree": 120
+ }
+]

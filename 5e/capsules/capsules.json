@@ -1,0 +1,74 @@
+[
+ {
+  "code": "G1",
+  "titre": "Construire un symétrique",
+  "sous_titre": "",
+  "duree": 85
+ },
+ {
+  "code": "G2",
+  "titre": "Propriétés de la symétrie centrale",
+  "sous_titre": "",
+  "duree": 102
+ },
+ {
+  "code": "N1",
+  "titre": "Calculer sans parenthèses 1",
+  "sous_titre": "",
+  "duree": 112
+ },
+ {
+  "code": "N2",
+  "titre": "Calculer sans parenthèses 2",
+  "sous_titre": "",
+  "duree": 102
+ },
+ {
+  "code": "N3",
+  "titre": "Calculer avec des parenthèses",
+  "sous_titre": "",
+  "duree": 102
+ },
+ {
+  "code": "N4",
+  "titre": "Le vocabulaire des calculs",
+  "sous_titre": "",
+  "duree": 86
+ },
+ {
+  "code": "N7",
+  "titre": "Les nombres relatifs",
+  "sous_titre": "",
+  "duree": 83
+ },
+ {
+  "code": "N8",
+  "titre": "La droite graduée",
+  "sous_titre": "",
+  "duree": 87
+ },
+ {
+  "code": "N9",
+  "titre": "Comparer des nombres relatifs",
+  "sous_titre": "",
+  "duree": 109
+ },
+ {
+  "code": "O1",
+  "titre": "Calculer une probabilité",
+  "sous_titre": "",
+  "duree": 86
+ },
+ {
+  "code": "O2",
+  "titre": "Reconnaître la proportionnalité",
+  "sous_titre": "",
+  "duree": 107
+ },
+ {
+  "code": "O3",
+  "titre": "Compléter un tableau de proportionnalité",
+  "sous_titre": "",
+  "duree": 87
+ }
+]
